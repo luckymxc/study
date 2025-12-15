@@ -1,0 +1,97 @@
+[
+  {
+    "name": "开始",
+    "icon": "node_start",
+    "shape": "sf-start",
+    "labelRule": "incremental",
+    "data": {
+      "code": "start",
+      "label": "SE",
+      "desc": "",
+      "type": "none",
+      "activityKey": "start",
+      "activityType": "none",
+      "document": ""
+    }
+  },
+  {
+    "name": "结束",
+    "icon": "node_end",
+    "shape": "sf-end",
+    "labelRule": "incremental",
+    "data": {
+      "code": "end",
+      "label": "EE",
+      "desc": "",
+      "type": "none",
+      "activityKey": "end",
+      "activityType": "none",
+      "document": ""
+    }
+  },
+  {
+    "name": "网关",
+    "icon": "node_gateway",
+    "shape": "sf-gateway",
+    "labelRule": "incremental",
+    "data": {
+      "code": "gateway",
+      "label": "GW",
+      "desc": "",
+      "type": "parallel",
+      "activityKey": "gateway",
+      "activityType": "parallel",
+      "document": "",
+      "gatewayType": "split"
+    }
+  },
+  {
+    "name": "任务",
+    "icon": "node_task",
+    "shape": "sf-task",
+    "labelRule": "incremental",
+    "data": {
+      "code": "task",
+      "label": "UT",
+      "desc": "",
+      "type": "user",
+      "activityKey": "task",
+      "document": "",
+      "activityType": "user",
+      "partner": {
+        "allocation": "direct",
+        "partnerName": [],
+        "classPath": "",
+        "customParams": []
+      },
+      "workItem": {
+        "getWay": "auto",
+        "autoWay": "load"
+      },
+      "variableWorkItems": []
+    }
+  },
+  {
+    "name": "子流程活动",
+    "icon": "node_callActivity",
+    "shape": "sf-callActivity",
+    "labelRule": "incremental",
+    "data": {
+      "code": "callActivity",
+      "label": "CA",
+      "desc": "",
+      "activityKey": "callActivity",
+      "document": "",
+      "callAct": {
+        "designWay": "direct",
+        "directName": "",
+        "directVersion": "",
+        "variableName": "",
+        "variableVersion": "",
+        "autoMapping": false,
+        "autoRun": false
+      },
+      "variableTasks": []
+    }
+  }
+]
